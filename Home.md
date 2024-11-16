@@ -4,4 +4,5 @@ This API provides access to the real time details of users' Stripe accounts incl
 * Balance: Displays the available and pending balance.
 * Transaction history: Displays history of the past three months transactions.
 * Currency: Displays the currency used in each transaction.
+
 `The API can be used by developers to collect information Stripe account information of users to assist them with their queries.`
