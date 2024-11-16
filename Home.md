@@ -17,5 +17,7 @@ To access the Stripe API, developers have to use the 'Secret Key' provided by St
 6. `Click 'Reveal test key' in the 'Secret key' row to access the secret key. `
 7. Copy the secret key to use while accessing the API.
 
+# Endpoints
+
  
 
