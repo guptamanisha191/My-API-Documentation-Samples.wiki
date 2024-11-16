@@ -6,3 +6,6 @@ This API provides access to the real time details of users' Stripe accounts, inc
 * Currency: Displays the currency used in each transaction.
 
 `The API can be used by developers to collect 'Stripe account' information of users to assist them with their queries. `
+
+# Authentication
+To access the Stripe API, developers have to use the 'Secret Key' provided by Stripe.
