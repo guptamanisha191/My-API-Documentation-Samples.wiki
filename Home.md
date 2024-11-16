@@ -8,4 +8,5 @@ This API provides access to the real time details of users' Stripe accounts, inc
 `The API can be used by developers to collect 'Stripe account' information of users to assist them with their queries. `
 
 # Authentication
-To access the Stripe API, developers have to use the 'Secret Key' provided by Stripe.
+To access the Stripe API, developers have to use the 'Secret Key' provided by Stripe. To access the key:
+1. Navigate to the Stripe API webpage, 
