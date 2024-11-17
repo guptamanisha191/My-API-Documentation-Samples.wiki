@@ -62,7 +62,7 @@ The following codes are retrieved in Response of the API:
 * 401: Unauthorized
 `{
     "error": {
-        "message": "You did not provide an API key. You need to provide your API key in the Authorization header, using Bearer auth (e.g. 'Authorization: Bearer YOUR_SECRET_KEY'). See https://stripe.com/docs/api#authentication for details, or we can help at https://support.stripe.com/.",
+        "message": "You did not provide an API key. You need to provide your API key in the Authorization header, using Bearer auth (e.g. 'Authorization: Bearer YOUR_SECRET_KEY'). See [https://stripe.com/docs/api#authentication](https://docs.stripe.com/api#authentication) for details, or we can help at [ https://support.stripe.com/.](https://support.stripe.com/)",
         "type": "invalid_request_error"
     }
 }`
@@ -71,10 +71,10 @@ The following codes are retrieved in Response of the API:
 `{
     "error": {
         "code": "parameter_unknown",
-        "doc_url": "https://stripe.com/docs/error-codes/parameter-unknown",
+        "doc_url": "[https://stripe.com/docs/error-codes/parameter-unknown](https://docs.stripe.com/error-codes#parameter-unknown)",
         "message": "Received unknown parameter: parameter 1",
         "param": "parameter 1",
-        "request_log_url": "https://dashboard.stripe.com/test/logs/req_2cxstaMle5BD74?t=1731835909",
+        "request_log_url": "[https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331](https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331)",
         "type": "invalid_request_error"
     }
 }`
