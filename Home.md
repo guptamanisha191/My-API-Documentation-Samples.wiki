@@ -60,12 +60,12 @@ The following codes are retrieved in Response of the API:
 }`
 
 * 401: Unauthorized
-`{
+{
     "error": {
-        "message": "You did not provide an API key. You need to provide your API key in the Authorization header, using Bearer auth (e.g. 'Authorization: Bearer YOUR_SECRET_KEY'). See [https://stripe.com/docs/api#authentication](https://docs.stripe.com/api#authentication) for details, or we can help at [ https://support.stripe.com/.](https://support.stripe.com/)",
+        "message": "You did not provide an API key. You need to provide your API key in the Authorization header, using Bearer auth (e.g. 'Authorization: Bearer YOUR_SECRET_KEY'). See [https://stripe.com/docs/api#authentication](https://stripe.com/docs/api#authentication) for details, or we can help at [https://support.stripe.com/.](https://support.stripe.com/)",
         "type": "invalid_request_error"
     }
-}`
+}
 
 * 400: Bad Request
 {
