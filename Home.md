@@ -75,9 +75,7 @@ The following codes are retrieved in Response of the API:
         "message": "Received unknown parameter: parameter 1",
         "param": "parameter 1",
         "request_log_url": "https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331",
-        "type": "invalid_request_error"[https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331](https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331)
-    }
-}[https://stripe.com/docs/error-codes/parameter-unknown](https://docs.stripe.com/error-codes#parameter-unknown)
+        "type": "invalid_request_error"[https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331]
 
 #### **Response Parameters**
 
