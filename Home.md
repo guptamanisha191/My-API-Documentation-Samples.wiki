@@ -32,11 +32,7 @@ _* The API returns request responses in JSON format. When an API request returns
 
 * **Endpoint URL of Request**: `{{baseUrl}}/v1/balance`.
 
-* **Response Parameters**: 
-1. Object (required, string): The object for which to retrieve data. Our object is 'balance' in user's Stripe account.
-2. Available (required, string): The available balance in the account. It displays the 'amount', 'currency', and 'source type' of the available balance.
-3. Pending (required, string): The pending balance in the account. It displays the 'amount', 'currency', and 'source type' of the pending balance.
-
+* **Response**: 
 The following codes are retrieved in Response of the API:
 
 * 200: OK
@@ -71,8 +67,23 @@ The following codes are retrieved in Response of the API:
     }
 }`
 
+* 400: Bad Request
+`{
+    "error": {
+        "code": "parameter_unknown",
+        "doc_url": "https://stripe.com/docs/error-codes/parameter-unknown",
+        "message": "Received unknown parameter: parameter 1",
+        "param": "parameter 1",
+        "request_log_url": "https://dashboard.stripe.com/test/logs/req_2cxstaMle5BD74?t=1731835909",
+        "type": "invalid_request_error"
+    }
+}`
 
+#### **Response Parameters**
 
+1. Object (required, string): The object for which to retrieve data. Our object is 'balance' in user's Stripe account.
+2. Available (required, string): The available balance in the account. It displays the 'amount', 'currency', and 'source type' of the available balance.
+3. Pending (required, string): The pending balance in the account. It displays the 'amount', 'currency', and 'source type' of the pending balance.
 
 
 
