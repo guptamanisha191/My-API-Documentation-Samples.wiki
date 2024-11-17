@@ -1,9 +1,9 @@
-Welcome to the My-API-Documentation-Samples portfolio!
+# Welcome to the My API Documentation Samples Portfolio!
 # Introduction to Stripe API
 This API provides access to the real time details of users' Stripe accounts, including:
-* Balance: Displays the available and pending balance.
-* Transaction history: Displays history of the past three months transactions.
-* Currency: Displays the currency used in each transaction.
+* **Balance**: Displays the available and pending balance.
+* **Transactions**: Displays history of the past three months transactions.
+* **Currency**: Displays the currency used in each transaction.
 
 `The API can be used by developers to collect 'Stripe account' information of users to assist them with their queries. `
 
@@ -12,12 +12,16 @@ To access the Stripe API, developers have to use the 'Secret Key' provided by St
 1. Navigate to the Stripe API webpage, ` https://docs.stripe.com/api`.
 2. Create an account by 'Signing in' and log in using your credentials.
 3. Click the 'New Business' dropdown on the 'Stripe API' page and click 'Open Dashboard'.
-4. Type 'API Key' in the 'Search bar' and click Enter.
+4. Type 'API Key' in the 'Search bar' and click 'Enter'.
 5. Click 'Developers > API Keys' in the search results.
 6. `Click 'Reveal test key' in the 'Secret key' row to access the secret key. `
 7. Copy the secret key to use while accessing the API.
+Stripe API supports the following authentication types:
+
+_**Note**: All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail._
 
 # Endpoints
+
 
  
 
