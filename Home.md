@@ -36,7 +36,7 @@ _* The API returns request responses in JSON format. When an API request returns
 The following codes are retrieved in Response of the API:
 
 * 200: OK
-`{
+{
     "object": "balance",
     "available": [
         {
@@ -57,7 +57,7 @@ The following codes are retrieved in Response of the API:
             }
         }
     ]
-}`
+}
 
 * 401: Unauthorized
 {
