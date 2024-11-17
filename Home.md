@@ -30,12 +30,49 @@ _* The API returns request responses in JSON format. When an API request returns
 
 * **Method**: Only 'GET' operation is possible in the API.
 
-* **Endpoint URL of Request: ** `{{baseUrl}}/v1/balance`.
+* **Endpoint URL of Request**: `{{baseUrl}}/v1/balance`.
 
-* **Parameters in Response**: 
+* **Response Parameters**: 
 1. Object (required, string): The object for which to retrieve data. Our object is 'balance' in user's Stripe account.
-2. Available (required, string): The available balance in the account. It displays the 'amount' and 'currency' of the available balance.
-3. Pending (required, string): The pending balance in the account. It displays the 'amount' and 'currency' of the pending balance.
+2. Available (required, string): The available balance in the account. It displays the 'amount', 'currency', and 'source type' of the available balance.
+3. Pending (required, string): The pending balance in the account. It displays the 'amount', 'currency', and 'source type' of the pending balance.
+
+The following codes are retrieved in Response of the API:
+
+* 200: OK
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
+
+* 401: Unauthorized
+`{
+    "error": {
+        "message": "You did not provide an API key. You need to provide your API key in the Authorization header, using Bearer auth (e.g. 'Authorization: Bearer YOUR_SECRET_KEY'). See https://stripe.com/docs/api#authentication for details, or we can help at https://support.stripe.com/.",
+        "type": "invalid_request_error"
+    }
+}`
+
+
+
 
 
 
