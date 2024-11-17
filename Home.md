@@ -16,11 +16,11 @@ To access the Stripe API, developers have to use the 'Secret Key' provided by St
 5. Click 'Developers > API Keys' in the search results.
 6. `Click 'Reveal test key' in the 'Secret key' row to access the secret key. `
 7. Copy the secret key to use while accessing the API.
-Stripe API supports the 'Bearer Token' authentication type. `For example: curl https://api.stripe.com/v1/charges \`.
+Stripe API supports the 'Bearer Token' authentication type. Use the token to authenticate while sending request.
 
-_NOTE:_
+_NOTE: _
 
-_* All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail._
+_* All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail. _
 
 _* The API returns request responses in JSON format. When an API request returns an error, it is sent in the JSON response as an error key. _
 
@@ -28,11 +28,15 @@ _* The API returns request responses in JSON format. When an API request returns
 
 ### Balance
 
-*Method: Only 'GET' operation is possible in the API.
+* **Method**: Only 'GET' operation is possible in the API.
 
-*Endpoint URL: `{{baseUrl}}/v1/balance`.
+* **Endpoint URL of Request: ** `{{baseUrl}}/v1/balance`.
 
-* 
+* **Parameters in Response**: 
+1. Object (required, string): The object for which to retrieve data. Our object is 'balance' in user's Stripe account.
+2. Available (required, string): The available balance in the account. It displays the 'amount' and 'currency' of the available balance.
+3. Pending (required, string): The pending balance in the account. It displays the 'amount' and 'currency' of the pending balance.
+
 
 
 
