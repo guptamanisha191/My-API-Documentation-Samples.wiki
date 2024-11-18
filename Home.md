@@ -79,6 +79,6 @@ The following codes are retrieved in Response of the API:
 
 #### **Response Parameters**
 
-1. Object (required, string): The object for which API should retrieve data. Our object is 'balance' in user's Stripe account.
-2. Available (required, string): The available balance in the account. It displays the 'amount', 'currency', and 'source type' of the available balance.
-3. Pending (required, string): The pending balance in the account. It displays the 'amount', 'currency', and 'source type' of the pending balance.
+1. Object (string): The object for which API should retrieve data. Our object is 'balance' in user's Stripe account.
+2. Available (string): The available balance in the account. It displays the 'amount', 'currency', and 'source type' of the available balance.
+3. Pending (string): The pending balance in the account. It displays the 'amount', 'currency', and 'source type' of the pending balance.
