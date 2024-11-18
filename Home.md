@@ -30,7 +30,7 @@ _* The API returns request responses in JSON format. When an API request returns
 
 * **Method**: Only 'GET' operation is possible in the API.
 
-* **Endpoint URL of Request**: `{{baseUrl}}/v1/balance`.
+* **Endpoint URL of Request**: `https://api.stripe.com/v1/balance?parameter 1=boolean`.
 
 * **Response**: 
 The following codes are retrieved in Response of the API:
