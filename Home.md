@@ -20,7 +20,7 @@ Stripe API supports the 'Bearer Token' authentication type. Use the token to aut
 
 _NOTE:_
 
-_* All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail. _
+_* All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail._
 
 _* The API returns request responses in JSON format. When an API request returns an error, it is sent in the JSON response as an error key._
 
