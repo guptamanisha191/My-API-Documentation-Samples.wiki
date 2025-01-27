@@ -1,13 +1,13 @@
 # Welcome to My API Documentation Sample Portfolio!
-# Introduction to Stripe API
+## Introduction to Stripe API
 This API provides access to the real time details of users' Stripe accounts, including:
 * **Balance**: Displays the available and pending balance.
 * **Transactions**: Displays history of the past three months transactions.
 * **Currency**: Displays the currency used in each transaction.
 
-`The API can be used by developers to collect 'Stripe account' information of users to assist them with their queries. `
+`The API can be used by developers to collect 'Stripe account' information of users to assist them with their queries.`
 
-# Authentication
+## Authentication
 To access the Stripe API, developers have to use the 'Secret Key' provided by Stripe. To access the key:
 1. Navigate to the Stripe API webpage, [https://docs.stripe.com/api](https://docs.stripe.com/api).
 2. Create an account by 'Signing in' and then log in using your credentials.
@@ -16,13 +16,13 @@ To access the Stripe API, developers have to use the 'Secret Key' provided by St
 5. Click '[Developers > API Keys](https://dashboard.stripe.com/test/search?query=autentication%20key)' in the search results.
 6. Click '[Reveal test key](https://dashboard.stripe.com/test/apikeys)' in the 'Secret key' row to access the secret key.
 7. Copy the secret key to use while accessing the API.
-Stripe API supports the 'Bearer Token' authentication type. Use the token to authenticate while sending request.
+Stripe API supports the 'Bearer Token' authentication type. Use the token for authentication while sending requests.
 
 _NOTE:_
 
 _* All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail._
 
-_* The API returns request responses in JSON format. When an API request returns an error, it is sent in the JSON response as an error key._
+_* The API returns request responses in JSON format. When API requests return errors, they are sent in the JSON response as error keys._
 
 ## Functionality supported by the API
 
@@ -79,6 +79,6 @@ The following codes are retrieved in Response of the API:
 
 #### **Response Parameters**
 
-1. Object (string): The object for which API should retrieve data. Our object is 'balance' in user's Stripe account.
+1. Object (string): The object for which API should retrieve data. Our object is 'balance' in users' Stripe accounts.
 2. Available (string): The available balance in the account. It displays the 'amount', 'currency', and 'source type' of the available balance.
 3. Pending (string): The pending balance in the account. It displays the 'amount', 'currency', and 'source type' of the pending balance.
