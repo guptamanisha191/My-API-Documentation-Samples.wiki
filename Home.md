@@ -68,6 +68,8 @@ The following codes are retrieved in Response of the API:
         "param": "parameter 1",
         "request_log_url": "https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331",
         "type": "invalid_request_error"[https://dashboard.stripe.com/test/logs/req_l2VmrBXHZw0RqR?t=1731836331]
+            }
+}
 * 401: Unauthorized
 {
     "error": {
