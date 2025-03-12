@@ -1,4 +1,3 @@
-# Welcome to My API Documentation Sample Portfolio!
 ## Introduction to Stripe API
 This API provides access to the real time details of users' Stripe accounts, including:
 * **Balance**: Displays the available and pending balance.
