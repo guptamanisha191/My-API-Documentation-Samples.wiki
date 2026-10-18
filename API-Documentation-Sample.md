@@ -8,14 +8,16 @@ This API provides access to the real time details of users' Stripe accounts, inc
 
 ## Authentication
 To access the Stripe API, developers have to use the **Secret Key** provided by Stripe. To access the key:
-1. Navigate to the Stripe API webpage, [https://docs.stripe.com/api](https://docs.stripe.com/api).
-2. Create an account by 'Signing in' and then log in using your credentials.
-3. Click the 'New Business' dropdown on the 'Stripe API' page and click 'Open Dashboard'.
-4. Type 'API Key' in the 'Search bar' and click 'Enter'.
-5. Click '[Developers > API Keys](https://dashboard.stripe.com/test/search?query=autentication%20key)' in the search results.
-6. Click '[Reveal test key](https://dashboard.stripe.com/test/apikeys)' in the 'Secret key' row to access the secret key.
+1. Navigate to the [Stripe API webpage (https://docs.stripe.com/api)](https://docs.stripe.com/api).
+The **API Reference** page is displayed.
+2. Click **Sign in** to create an account or use your credentials to log in.
+The **Stripe API** page is displayed.
+3. Click the **New Business** dropdown and then select **Open Dashboard**.
+4. Type **API Key** in the **Search bar** and click **Enter**.
+5. Click **[Developers > API Keys](https://dashboard.stripe.com/test/search?query=autentication%20key)** in the search results.
+6. Click **[Reveal test key](https://dashboard.stripe.com/test/apikeys)** in the **Secret key** row to access the secret key.
 7. Copy the secret key to use while accessing the API.
-Stripe API supports the 'Bearer Token' authentication type. Use the token for authentication while sending requests.
+Stripe API supports the **Bearer Token** authentication type. Use the token for authentication while sending requests.
 
 _NOTE:_
 
@@ -27,9 +29,9 @@ _* The API returns request responses in JSON format. When API requests return er
 
 ### Balance
 
-* **Method**: Only 'GET' operation is possible in the API.
+* **Method**: Only 'GET' operation is possible in the API
 
-* **Endpoint URL of Request**: `https://api.stripe.com/v1/balance`.
+* **Endpoint URL of Request**: `https://api.stripe.com/v1/balance`
 
 * **Response**: 
 The following codes are retrieved in Response of the API:
