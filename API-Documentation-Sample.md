@@ -7,10 +7,10 @@ This API provides access to the real time details of users' Stripe accounts, inc
 `The API can be used by developers to collect users' 'Stripe account' information to assist them with their queries.`
 
 ## Authentication
-To access the Stripe API, developers have to use the **Secret Key** provided by Stripe. To access the key:
+To access the Stripe API, developers must use the **Secret Key** provided by Stripe. To access the key:
 1. Navigate to the [Stripe API webpage (https://docs.stripe.com/api)](https://docs.stripe.com/api).
 The **API Reference** page is displayed.
-2. Click **Sign in** to create an account or use your credentials to log in.
+2. Click **Sign in** to create an account or use your credentials to log in to an existing account.
 The **Stripe API** page is displayed.
 3. Click the **New Business** dropdown and then select **Open Dashboard**.
 4. Type **API Key** in the **Search bar** and click **Enter**.
@@ -29,7 +29,7 @@ _* The API returns request responses in JSON format. When API requests return er
 
 ### Balance
 
-* **Method**: Only 'GET' operation is possible in the API
+* **Method**: GET
 
 * **Endpoint URL of Request**: `https://api.stripe.com/v1/balance`
 
@@ -74,7 +74,7 @@ The following codes are retrieved in Response of the API:
 * 401: Unauthorized
 {
     "error": {
-        "message": "You did not provide an API key. You need to provide your API key in the Authorization header, using Bearer auth (e.g. 'Authorization: Bearer YOUR_SECRET_KEY'). See [https://stripe.com/docs/api#authentication](https://stripe.com/docs/api#authentication) for details, or we can help at [https://support.stripe.com/.](https://support.stripe.com/)",
+        "message": "You did not provide an API key. You need to provide your API key in the Authorization header, using Bearer auth (for example, 'Authorization: Bearer YOUR_SECRET_KEY'). See [https://stripe.com/docs/api#authentication](https://stripe.com/docs/api#authentication) for details, or we can help at [https://support.stripe.com/.](https://support.stripe.com/)",
         "type": "invalid_request_error"
     }
 }
